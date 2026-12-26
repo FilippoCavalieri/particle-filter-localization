@@ -38,25 +38,26 @@ Tasks evaluated:
 		Example: sudo apt install libpcl-dev libceres-dev ros-jazzy-pcl-conversions ros-jazzy-pcl-msgs  (this one applies to Ubuntu 24)        
     
 * Instructions to compile the code:
-        Clean the project:
-            rm -rf build install log
+
+  Clean the project:
+            - rm -rf build install log
             
-        Activate the ROS setup for the current session 
-            source /opt/ros/jazzy/setup.bash
+  Activate the ROS setup for the current session 
+            - source /opt/ros/jazzy/setup.bash
         
-        To compile the code run this command in a different terminal (in the src folder): 
-            colcon build --symlink-install 
+  To compile the code run this command in a different terminal (in the src folder): 
+            - colcon build --symlink-install 
         
-        To run the code:
-            . install/setup.bash
-            ros2 run pf pf_node
+  To run the code:
+            - . install/setup.bash
+            - ros2 run pf pf_node
 
-        As soon as you launch the executable you can start the simulation. To do so, open another terminal and write:
-            ros2 bag play data/techboard_log/
+  As soon as you launch the executable you can start the simulation. To do so, open another terminal and write:
+            - ros2 bag play data/techboard_log/
 
-        The executable generates a file called 'res.txt'
+  The executable generates a file called 'res.txt'
         
-	To generate the plot just write: "python3 plotter.py" (pay attention to the output file called res.txt with the trajectory and execution time of your implementation) 
+  To generate the plot just write: "python3 plotter.py" (pay attention to the output file called res.txt with the  trajectory and execution time of your implementation) 
 	
 ## Important Note
 - All the TODOs are in the file called "particle_filter.cpp" & "main.cpp" but you are more than free to modify any source file
