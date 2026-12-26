@@ -2,6 +2,7 @@
 Assignment 3
 
 Teaching: UNIMORE's Autonomous driving systems
+
 Academic Year: 2025/2026
 
 Objective: Localize a forklift using the LiDAR and landmarks as reference
