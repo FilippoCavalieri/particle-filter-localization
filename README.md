@@ -59,8 +59,8 @@ Tasks evaluated:
 	To generate the plot just write: "python3 plotter.py" (pay attention to the output file called res.txt with the trajectory and execution time of your implementation) 
 	
 ## Important Note
-    - All the TODOs are in the file called "particle_filter.cpp" & "main.cpp" but you are more than free to modify any source file
-    - In the folder you find 2 txt files:
-        * pf_slam.txt: Hipert's 'best' particle filter implementation
-        * res.txt: Nacho's 'prototype' particle filter implementation (feel free to use my result as reference)
+- All the TODOs are in the file called "particle_filter.cpp" & "main.cpp" but you are more than free to modify any source file
+- In the folder you find 2 txt files:
+  * pf_slam.txt: Hipert's 'best' particle filter implementation
+  * res.txt: Nacho's 'prototype' particle filter implementation (feel free to use my result as reference)
 
